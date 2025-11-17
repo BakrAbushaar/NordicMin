@@ -1,0 +1,102 @@
+---
+layout: base.njk
+---
+
+<article class="post">
+  <div class="container container--narrow">
+    <header class="post__header">
+      <h1 class="post__title fade-in">{{ title }}</h1>
+      <div class="post__meta">
+        <time datetime="{{ date | htmlDateString }}" class="post__date">
+          {{ date | readableDate }}
+        </time>
+        <span class="post__separator">·</span>
+        <span class="post__reading-time">{{ content | readingTime }} min read</span>
+      </div>
+    </header>
+
+    <div class="post__content reveal">
+      {{ content | safe }}
+    </div>
+
+    {% if tags %}
+    <footer class="post__footer">
+      <div class="post__tags">
+        {% for tag in tags %}
+          {% if tag != "blog" %}
+          <span class="tag">#{{ tag }}</span>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </footer>
+    {% endif %}
+
+    <nav class="post__navigation">
+      <a href="/blog/" class="btn btn--secondary">← Back to Journal</a>
+    </nav>
+  </div>
+</article>
+
+<style>
+.post__header {
+  margin-bottom: var(--space-4xl);
+  text-align: center;
+}
+
+.post__title {
+  font-size: var(--text-4xl);
+  font-weight: var(--weight-light);
+  margin-bottom: var(--space-lg);
+}
+
+.post__meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.post__separator {
+  color: var(--color-border);
+}
+
+.post__content {
+  margin-bottom: var(--space-4xl);
+}
+
+.post__footer {
+  padding-top: var(--space-2xl);
+  border-top: 1px solid var(--color-border);
+  margin-bottom: var(--space-2xl);
+}
+
+.post__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.tag {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-md);
+  font-size: var(--text-sm);
+  background-color: var(--color-secondary);
+  color: var(--color-text-light);
+  border-radius: var(--border-radius);
+}
+
+.post__navigation {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .post__title {
+    font-size: var(--text-3xl);
+  }
+}
+</style>
+

@@ -1,0 +1,161 @@
+---
+layout: base.njk
+---
+
+<article class="project">
+  <div class="container container--narrow">
+    <header class="project__header">
+      <h1 class="project__title fade-in">{{ title }}</h1>
+      <p class="project__description">{{ description }}</p>
+      
+      <div class="project__meta">
+        <time datetime="{{ date | htmlDateString }}" class="project__date">
+          {{ date | readableDate }}
+        </time>
+        {% if status %}
+        <span class="project__status project__status--{{ status }}">{{ status }}</span>
+        {% endif %}
+      </div>
+
+      {% if github or demo %}
+      <div class="project__links">
+        {% if github %}
+        <a href="{{ github }}" class="btn btn--secondary" target="_blank" rel="noopener">
+          View on GitHub →
+        </a>
+        {% endif %}
+        {% if demo %}
+        <a href="{{ demo }}" class="btn btn--primary" target="_blank" rel="noopener">
+          Live Demo →
+        </a>
+        {% endif %}
+      </div>
+      {% endif %}
+    </header>
+
+    {% if image %}
+    <div class="project__image reveal">
+      <img src="{{ image }}" alt="{{ title }}">
+    </div>
+    {% endif %}
+
+    <div class="project__content reveal">
+      {{ content | safe }}
+    </div>
+
+    {% if tags %}
+    <footer class="project__footer">
+      <div class="project__tags">
+        {% for tag in tags %}
+          {% if tag != "projects" %}
+          <span class="tag">#{{ tag }}</span>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </footer>
+    {% endif %}
+
+    <nav class="project__navigation">
+      <a href="/projects/" class="btn btn--secondary">← Back to Projects</a>
+    </nav>
+  </div>
+</article>
+
+<style>
+.project__header {
+  margin-bottom: var(--space-4xl);
+  text-align: center;
+}
+
+.project__title {
+  font-size: var(--text-4xl);
+  font-weight: var(--weight-light);
+  margin-bottom: var(--space-lg);
+}
+
+.project__description {
+  font-size: var(--text-xl);
+  color: var(--color-text-light);
+  margin-bottom: var(--space-xl);
+}
+
+.project__meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-xl);
+}
+
+.project__status {
+  padding: var(--space-xs) var(--space-md);
+  background-color: var(--color-secondary);
+  border-radius: var(--border-radius);
+}
+
+.project__status--active {
+  background-color: #E8F5E9;
+  color: #2C5F2D;
+}
+
+.project__links {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: center;
+}
+
+.project__image {
+  margin-bottom: var(--space-4xl);
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+}
+
+.project__image img {
+  width: 100%;
+  height: auto;
+}
+
+.project__content {
+  margin-bottom: var(--space-4xl);
+}
+
+.project__footer {
+  padding-top: var(--space-2xl);
+  border-top: 1px solid var(--color-border);
+  margin-bottom: var(--space-2xl);
+}
+
+.project__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  justify-content: center;
+}
+
+.project__navigation {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .project__title {
+    font-size: var(--text-3xl);
+  }
+  
+  .project__description {
+    font-size: var(--text-lg);
+  }
+  
+  .project__links {
+    flex-direction: column;
+  }
+  
+  .project__links .btn {
+    width: 100%;
+  }
+}
+</style>
+

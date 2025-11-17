@@ -1,0 +1,28 @@
+---
+layout: base.njk
+title: Journal
+description: Thoughts on Nordic design, simplicity, and mindful living
+---
+
+<div class="container">
+  <header style="text-align: center; margin-bottom: var(--space-4xl);">
+    <h1 class="fade-in">Journal</h1>
+    <p style="font-size: var(--text-xl); color: var(--color-text-light); max-width: 600px; margin: 0 auto;" class="reveal">
+      Exploring Nordic design, simplicity, and the art of mindful living
+    </p>
+  </header>
+
+  <div class="grid grid--3">
+    {% for post in collections.blog %}
+    <article class="card stagger-item">
+      <time datetime="{{ post.date | htmlDateString }}" style="font-size: var(--text-sm); color: var(--color-text-light); display: block; margin-bottom: var(--space-md);">
+        {{ post.date | readableDate }}
+      </time>
+      <h2 class="card__title">{{ post.data.title }}</h2>
+      <p class="card__text">{{ post.data.description }}</p>
+      <a href="{{ post.url }}" class="card__link">Read More →</a>
+    </article>
+    {% endfor %}
+  </div>
+</div>
+

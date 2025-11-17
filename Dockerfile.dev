@@ -1,0 +1,19 @@
+# Development Dockerfile for Nordic Minimalism
+
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Install dependencies
+COPY package*.json ./
+RUN npm install
+
+# Copy source files
+COPY . .
+
+# Expose development server port
+EXPOSE 8080
+
+# Start development server with hot reload
+CMD ["npm", "run", "dev"]
+

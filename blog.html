@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal | Nordic Minimalism</title>
+  <meta name="description" content="Thoughts on Nordic design, simplicity, and mindful living">
+  <link rel="icon" type="image/x-icon" href="src/favicon.ico">
+  <link rel="stylesheet" href="src/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo">Nordic Minimalism</a>
+        
+        <nav class="nav" id="nav">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="blog.html" class="nav__link nav__link--active">Journal</a></li>
+            <li><a href="projects.html" class="nav__link">Projects</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+            <li>
+              <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                  <path class="sun" d="M10 3a1 1 0 011 1v1a1 1 0 11-2 0V4a1 1 0 011-1zm0 10a3 3 0 100-6 3 3 0 000 6zm0 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM3 10a1 1 0 011-1h1a1 1 0 110 2H4a1 1 0 01-1-1zm12 0a1 1 0 011-1h1a1 1 0 110 2h-1a1 1 0 01-1-1zM5.343 5.343a1 1 0 011.414 0l.707.707a1 1 0 01-1.414 1.414l-.707-.707a1 1 0 010-1.414zm8.486 8.486a1 1 0 011.414 0l.707.707a1 1 0 01-1.414 1.414l-.707-.707a1 1 0 010-1.414zM14.657 5.343a1 1 0 010 1.414l-.707.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM6.171 13.829a1 1 0 010 1.414l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 0z"/>
+                  <path class="moon" style="display: none;" d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/>
+                </svg>
+              </button>
+            </li>
+          </ul>
+        </nav>
+        
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <header style="text-align: center; margin-bottom: var(--space-4xl);">
+        <h1 class="fade-in">Journal</h1>
+        <p style="font-size: var(--text-xl); color: var(--color-text-light); max-width: 600px; margin: 0 auto;" class="reveal">
+          Exploring Nordic design, simplicity, and the art of mindful living
+        </p>
+      </header>
+
+      <div class="grid grid--3">
+        <article class="card stagger-item">
+          <time style="font-size: var(--text-sm); color: var(--color-text-light); display: block; margin-bottom: var(--space-md);">
+            March 20, 2024
+          </time>
+          <h2 class="card__title">Natural Materials: The Soul of Nordic Design</h2>
+          <p class="card__text">How wood, stone, wool, and linen bring warmth and connection to minimal spaces. Exploring the materials that define Scandinavian interiors.</p>
+          <span class="card__link">Read More →</span>
+        </article>
+
+        <article class="card stagger-item">
+          <time style="font-size: var(--text-sm); color: var(--color-text-light); display: block; margin-bottom: var(--space-md);">
+            March 5, 2024
+          </time>
+          <h2 class="card__title">Hygge: Creating Comfort in Minimalist Spaces</h2>
+          <p class="card__text">How Danish hygge brings warmth and coziness to clean, minimal interiors without sacrificing the principles of simplicity.</p>
+          <span class="card__link">Read More →</span>
+        </article>
+
+        <article class="card stagger-item">
+          <time style="font-size: var(--text-sm); color: var(--color-text-light); display: block; margin-bottom: var(--space-md);">
+            February 10, 2024
+          </time>
+          <h2 class="card__title">Light as Material: The Role of Natural Light</h2>
+          <p class="card__text">How Scandinavian designers harness light to transform spaces and enhance wellbeing in the face of long, dark winters.</p>
+          <span class="card__link">Read More →</span>
+        </article>
+
+        <article class="card stagger-item">
+          <time style="font-size: var(--text-sm); color: var(--color-text-light); display: block; margin-bottom: var(--space-md);">
+            January 15, 2024
+          </time>
+          <h2 class="card__title">The Philosophy of Lagom: Finding Balance in Design</h2>
+          <p class="card__text">Exploring the Swedish concept of 'just right' and its influence on Nordic minimalism and sustainable living.</p>
+          <span class="card__link">Read More →</span>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__section">
+          <h4>Nordic Minimalism</h4>
+          <p>Exploring the history and aesthetics of Nordic Minimalism</p>
+        </div>
+        
+        <div class="footer__section">
+          <h4>Links</h4>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Home</a>
+            <a href="about.html" class="footer__link">About</a>
+            <a href="blog.html" class="footer__link">Journal</a>
+            <a href="projects.html" class="footer__link">Projects</a>
+            <a href="contact.html" class="footer__link">Contact</a>
+          </div>
+        </div>
+        
+        <div class="footer__section">
+          <h4>Connect</h4>
+          <div class="footer__links">
+            <a href="https://github.com/username" class="footer__link" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/username" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:hello@nordicmin.design" class="footer__link">Email</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; Nordic Minimalism 2024. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/js/main.js"></script>
+</body>
+</html>
+

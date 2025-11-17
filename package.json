@@ -1,0 +1,27 @@
+{
+  "name": "nordic-minimalism",
+  "version": "1.0.0",
+  "description": "A website exploring Nordic Minimalism through the lens of minimalist design",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080 --open=index.html",
+    "dev": "live-server --port=8080 --open=index.html",
+    "serve": "live-server --port=8080"
+  },
+  "keywords": [
+    "nordic",
+    "minimalism",
+    "design",
+    "portfolio",
+    "static-site"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+

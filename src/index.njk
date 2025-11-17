@@ -1,0 +1,167 @@
+---
+layout: base.njk
+title: Home
+description: Exploring the history and aesthetics of Nordic Minimalism
+---
+
+<section class="hero">
+  <div class="container">
+    <h1 class="hero__title fade-in">Nordic Minimalism</h1>
+    <p class="hero__subtitle slide-in-left">
+      Where simplicity meets functionality, and light transforms space into art.
+    </p>
+    <div class="hero__cta slide-in-right">
+      <a href="/about/" class="btn btn--primary">Explore History</a>
+      <a href="/blog/" class="btn btn--secondary">Read Journal</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background-color: var(--color-primary);">
+  <div class="container">
+    <div class="section__header">
+      <h6 class="reveal">Philosophy</h6>
+      <h2 class="section__title reveal">The Essence of Nordic Design</h2>
+      <p class="section__subtitle reveal">
+        A design movement born from the Nordic landscape, where harsh winters and fleeting summers 
+        shaped a philosophy of functional beauty and mindful simplicity.
+      </p>
+    </div>
+
+    <div class="grid grid--3">
+      <div class="card stagger-item">
+        <h3 class="card__title">Functionality</h3>
+        <p class="card__text">
+          Every element serves a purpose. Form is never separate from function, 
+          creating spaces and objects that enhance daily life without unnecessary complexity.
+        </p>
+      </div>
+
+      <div class="card stagger-item">
+        <h3 class="card__title">Light & Space</h3>
+        <p class="card__text">
+          Maximizing natural light to combat long, dark winters. White walls, 
+          large windows, and reflective surfaces create bright, airy environments.
+        </p>
+      </div>
+
+      <div class="card stagger-item">
+        <h3 class="card__title">Natural Materials</h3>
+        <p class="card__text">
+          Wood, stone, leather, and wool connect interiors to the Nordic landscape. 
+          Materials age gracefully, telling stories through their patina.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__header">
+      <h6 class="reveal">Principles</h6>
+      <h2 class="section__title reveal">Design Philosophy</h2>
+    </div>
+
+    <div class="grid grid--2" style="gap: var(--space-4xl);">
+      <div class="reveal">
+        <h3>Less is More</h3>
+        <p>
+          Nordic minimalism embraces the principle that reduction brings clarity. 
+          By removing the superfluous, we reveal what truly matters. Each object, 
+          each line, each color choice is intentional and meaningful.
+        </p>
+        <p>
+          This isn't about deprivation, but about creating space for life to unfold. 
+          Clean surfaces become canvases for light and shadow. Empty spaces allow 
+          the mind to rest and focus.
+        </p>
+      </div>
+
+      <div class="reveal">
+        <h3>Timeless Quality</h3>
+        <p>
+          Rather than following fleeting trends, Nordic design pursues longevity. 
+          Quality craftsmanship ensures pieces last generations, developing character 
+          over time rather than deteriorating.
+        </p>
+        <p>
+          This sustainable approach respects both resources and tradition. Furniture 
+          is made to be repaired, materials to age beautifully, designs to remain 
+          relevant across decades.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background-color: var(--color-secondary);">
+  <div class="container">
+    <div class="section__header">
+      <h6 class="reveal">Featured</h6>
+      <h2 class="section__title reveal">Design Projects</h2>
+      <p class="section__subtitle reveal">
+        Exploring contemporary interpretations of Nordic minimalism
+      </p>
+    </div>
+
+    <div class="grid grid--2">
+      {% for project in collections.featured | limit(4) %}
+      <article class="card stagger-item">
+        {% if project.data.image %}
+        <img src="{{ project.data.image }}" alt="{{ project.data.title }}" style="margin-bottom: var(--space-lg);">
+        {% endif %}
+        <h3 class="card__title">{{ project.data.title }}</h3>
+        <p class="card__text">{{ project.data.description }}</p>
+        <a href="{{ project.url }}" class="card__link">View Project →</a>
+      </article>
+      {% endfor %}
+    </div>
+
+    <div style="text-align: center; margin-top: var(--space-4xl);">
+      <a href="/projects/" class="btn btn--secondary">View All Projects</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__header">
+      <h6 class="reveal">Latest</h6>
+      <h2 class="section__title reveal">From the Journal</h2>
+      <p class="section__subtitle reveal">
+        Thoughts on design, simplicity, and mindful living
+      </p>
+    </div>
+
+    <div class="grid grid--3">
+      {% for post in collections.blog | limit(3) %}
+      <article class="card stagger-item">
+        <time datetime="{{ post.date | htmlDateString }}" class="post__date" style="font-size: var(--text-sm); color: var(--color-text-light); display: block; margin-bottom: var(--space-md);">
+          {{ post.date | readableDate }}
+        </time>
+        <h3 class="card__title">{{ post.data.title }}</h3>
+        <p class="card__text">{{ post.data.description }}</p>
+        <a href="{{ post.url }}" class="card__link">Read More →</a>
+      </article>
+      {% endfor %}
+    </div>
+
+    <div style="text-align: center; margin-top: var(--space-4xl);">
+      <a href="/blog/" class="btn btn--secondary">View All Posts</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background-color: var(--color-primary);">
+  <div class="container container--narrow" style="text-align: center;">
+    <h2 class="reveal" style="font-size: var(--text-3xl); margin-bottom: var(--space-lg);">
+      Let's Create Something Beautiful
+    </h2>
+    <p class="reveal" style="font-size: var(--text-lg); color: var(--color-text-light); margin-bottom: var(--space-2xl);">
+      Interested in collaborating or learning more about Nordic design principles?
+    </p>
+    <a href="/contact/" class="btn btn--primary reveal">Get in Touch</a>
+  </div>
+</section>
+

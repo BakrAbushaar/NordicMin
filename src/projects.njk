@@ -1,0 +1,40 @@
+---
+layout: base.njk
+title: Projects
+description: Contemporary interpretations of Nordic minimalism
+---
+
+<div class="container">
+  <header style="text-align: center; margin-bottom: var(--space-4xl);">
+    <h1 class="fade-in">Projects</h1>
+    <p style="font-size: var(--text-xl); color: var(--color-text-light); max-width: 600px; margin: 0 auto;" class="reveal">
+      Contemporary interpretations of Nordic design principles
+    </p>
+  </header>
+
+  <div class="grid grid--2">
+    {% for project in collections.projects %}
+    <article class="card stagger-item">
+      {% if project.data.image %}
+      <img src="{{ project.data.image }}" alt="{{ project.data.title }}" style="margin-bottom: var(--space-lg); border-radius: var(--border-radius);">
+      {% endif %}
+      
+      <div style="display: flex; gap: var(--space-sm); margin-bottom: var(--space-md); align-items: center;">
+        <time datetime="{{ project.date | htmlDateString }}" style="font-size: var(--text-sm); color: var(--color-text-light);">
+          {{ project.date | readableDate }}
+        </time>
+        {% if project.data.status %}
+        <span style="font-size: var(--text-xs); padding: var(--space-xs) var(--space-sm); background-color: var(--color-accent); color: white; border-radius: var(--border-radius); text-transform: uppercase;">
+          {{ project.data.status }}
+        </span>
+        {% endif %}
+      </div>
+      
+      <h2 class="card__title">{{ project.data.title }}</h2>
+      <p class="card__text">{{ project.data.description }}</p>
+      <a href="{{ project.url }}" class="card__link">View Project →</a>
+    </article>
+    {% endfor %}
+  </div>
+</div>
+

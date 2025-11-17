@@ -1,0 +1,86 @@
+/* Nordic Minimalism Design System */
+
+:root {
+  /* Color Palette - Nordic Minimalism */
+  --color-primary: #F5F5F0;        /* Warm White */
+  --color-secondary: #E8E6E1;      /* Light Gray */
+  --color-accent: #9CA89B;         /* Sage Green */
+  --color-dark: #2C2C2C;           /* Charcoal */
+  --color-text: #3A3A3A;           /* Dark Gray */
+  --color-text-light: #6B6B6B;     /* Medium Gray */
+  --color-border: #D9D9D9;         /* Light Border */
+  --color-background: #FFFFFF;     /* Pure White */
+  --color-muted: #C9C7C2;          /* Beige Gray */
+  
+  /* Natural Wood Tones */
+  --color-wood-light: #E8D5C4;     /* Light Birch */
+  --color-wood-medium: #C4A57B;    /* Medium Oak */
+  
+  /* Typography */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-secondary: 'Georgia', serif;
+  
+  /* Font Sizes - Minimal Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.5rem;       /* 24px */
+  --text-2xl: 2rem;        /* 32px */
+  --text-3xl: 2.5rem;      /* 40px */
+  --text-4xl: 3rem;        /* 48px */
+  --text-5xl: 3.5rem;      /* 56px */
+  
+  /* Font Weights */
+  --weight-light: 300;
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  
+  /* Spacing - Based on 8px grid */
+  --space-xs: 0.25rem;     /* 4px */
+  --space-sm: 0.5rem;      /* 8px */
+  --space-md: 1rem;        /* 16px */
+  --space-lg: 1.5rem;      /* 24px */
+  --space-xl: 2rem;        /* 32px */
+  --space-2xl: 3rem;       /* 48px */
+  --space-3xl: 4rem;       /* 64px */
+  --space-4xl: 6rem;       /* 96px */
+  --space-5xl: 8rem;       /* 128px */
+  
+  /* Layout */
+  --max-width: 1200px;
+  --max-width-text: 680px;
+  --border-radius: 2px;
+  --border-radius-lg: 4px;
+  
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 350ms ease;
+  
+  /* Shadows - Subtle */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.08);
+  
+  /* Line Heights */
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+  --leading-loose: 2;
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+  --color-primary: #2C2C2C;
+  --color-secondary: #3A3A3A;
+  --color-accent: #9CA89B;
+  --color-dark: #F5F5F0;
+  --color-text: #E8E6E1;
+  --color-text-light: #C9C7C2;
+  --color-border: #4A4A4A;
+  --color-background: #1A1A1A;
+  --color-muted: #6B6B6B;
+}
+
